@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CITY: KUNMING — 每个人都有自己的位置</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="site-nav"><a class="site-logo" href="index.html">CITY: KUNMING</a><div><a href="index.html">关于我</a><a class="active" href="zine.html">Zine</a><a href="music.html">音乐</a><a href="mailbox.html">留言箱</a></div></nav>
+    <main>
+      <section id="home" class="hero" style="--cover: url('素材/cover.jpg');">
+        <div class="cover-art" aria-label="CITY: KUNMING 封面">
+          <img src="素材/cover.jpg" alt="CITY: KUNMING 摄影小志封面" />
+        </div>
+        <a class="enter" href="#spread">进入第一组 <span>→</span></a>
+      </section>
+
+      <section id="spread" class="spread" aria-labelledby="spread-title">
+        <div class="spread-intro">
+          <p class="section-index">01 / EVERYONE HAS A PLACE HERE</p>
+          <h2 id="spread-title">每个人都能在这里找到自己的位置</h2>
+          <p class="spread-text">不同年龄、不同生活方式、不同节奏的人，都能在昆明找到一处适合自己的地方。</p>
+        </div>
+
+        <div class="photo-strip">
+          <button class="photo-arrow photo-arrow--left" type="button" aria-label="查看上一张">←</button>
+          <div class="photo-track" tabindex="0" aria-label="第一组照片，可拖动或横向滑动浏览">
+          <figure class="photo-card photo-card--wide">
+            <img src="素材/11.jpeg" alt="昆明湖边的人群与海鸥" />
+            <img class="hand-note hand-note--top" src="素材/1.png" alt="手写批注" />
+          </figure>
+          <figure class="photo-card photo-card--quiet">
+            <img src="素材/13.jpeg" alt="昆明地铁车厢中的乘客" />
+            <img class="hand-note hand-note--bottom" src="素材/2.png" alt="手写批注" />
+          </figure>
+          <figure class="photo-card photo-card--wide">
+            <img src="素材/12.jpeg" alt="水面上独自停留的人" />
+            <img class="hand-note hand-note--floor" src="素材/3.png" alt="手写批注" />
+          </figure>
+          </div>
+          <button class="photo-arrow photo-arrow--right" type="button" aria-label="查看下一张">→</button>
+        </div>
+
+        <a class="next-group-flower" href="#group-two" aria-label="进入第二组：花开四季">
+          <img src="素材/5.PNG" alt="进入第二组：花开四季" />
+        </a>
+        <blockquote><img class="hand-note--quote" src="素材/4.png" alt="昆明没有抛下任何一个人" /></blockquote>
+        <p class="scroll-hint">拖动或横向滑动浏览 <span>↔</span></p>
+      </section>
+
+      <div class="group-pair">
+      <section id="group-two" class="group-two">
+        <p class="section-index">02 / FLOWERS THROUGH THE YEAR</p>
+        <h2>花开四季</h2>
+        <p>点击照片，让这一季的文字从上方出现。</p>
+        <div class="flower-scene" role="button" tabindex="0" aria-expanded="false" aria-label="查看花的手写文案">
+          <img class="flower-photo" src="素材/6.jpeg" alt="昆明的花" />
+          <img class="flower-note" src="素材/7.png" alt="花的手写文案" />
+        </div>
+        <button class="page-turn page-turn--next" type="button" aria-label="向右翻到下一组"><img src="素材/13.png" alt="向右翻" /></button>
+      </section>
+
+      <section id="group-three" class="group-three">
+        <p class="section-index">03 / MOVING THROUGH THE CITY</p>
+        <div class="motion-stack" aria-label="点击叠放的图像查看手写文案">
+          <img class="motion-base" src="素材/8.jpeg" alt="城市中的移动场景" />
+          <button class="motion-layer motion-layer--one" type="button" aria-expanded="false" aria-label="查看第一条手写文案">
+            <img src="素材/9.png" alt="" />
+            <img class="motion-note" src="素材/11.png" alt="第一条手写文案" />
+          </button>
+          <button class="motion-layer motion-layer--two" type="button" aria-expanded="false" aria-label="查看第二条手写文案">
+            <img src="素材/10.png" alt="" />
+            <img class="motion-note" src="素材/12.png" alt="第二条手写文案" />
+            <img class="motion-note motion-note--third" src="素材/15.jpeg" alt="第三条文案图片" />
+          </button>
+        </div>
+        <button class="page-turn page-turn--back" type="button" aria-label="返回樱花"><img src="素材/14.png" alt="返回樱花" /></button>
+        <button class="page-turn page-turn--next group-three-next" type="button" aria-label="前往下一组"><img src="素材/22.png" alt="前往下一组" /></button>
+      </section>
+      </div>
+
+      <section id="group-four" class="group-four">
+        <div class="image-pair">
+          <button class="pair-toggle" type="button" aria-expanded="false" aria-label="点击查看下一张图片">
+            <img class="pair-photo" src="素材/17.jpeg" alt="第十七张图片" />
+            <img class="pair-flower" src="素材/16.png" alt="花朵叠加图" />
+            <img class="pair-note" src="素材/20.png" alt="第一组手写文案" />
+          </button>
+          <button class="pair-toggle" type="button" aria-expanded="false" aria-label="点击查看下一张图片">
+            <img class="pair-photo" src="素材/19.jpeg" alt="第十九张图片" />
+            <img class="pair-flower" src="素材/18.png" alt="花朵叠加图" />
+            <img class="pair-note" src="素材/21.png" alt="第二组手写文案" />
+          </button>
+        </div>
+        <button class="page-turn page-four-back" type="button" aria-label="返回上一组"><img src="素材/13.png" alt="返回上一组" /></button>
+      </section>
+
+      <section id="about" class="about">
+        <p class="section-index">ABOUT THIS PROJECT</p>
+        <p>这是一本关于昆明、日常与生活方式的摄影小志。它记录一座城市如何容纳不同的人，也记录一个人如何在城市里寻找自己的位置。</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>留言箱 · CITY: KUNMING</title><link rel="stylesheet" href="styles.css" /></head>
+<body class="hub-page mailbox-page">
+  <nav class="site-nav"><a class="site-logo" href="index.html">CITY: KUNMING</a><div><a href="index.html">关于我</a><a href="zine.html">Zine</a><a href="music.html">音乐</a><a class="active" href="mailbox.html">留言箱</a></div></nav>
+  <main class="simple-page">
+    <div class="mailbox-heading"><div><p class="section-index">MAILBOX</p><h1>把想说的话<br />留在这里。</h1></div><button class="mailbox-postbox" type="button" aria-expanded="false" aria-label="打开信箱"><img class="mailbox-front" src="素材/24.png" alt="信箱" /><img class="mailbox-back" src="素材/25.png" alt="打开的信箱" /></button></div><button class="mailbox-step" type="button" aria-label="打开展开信封"><img src="素材/26.png" alt="下一步" /></button>
+    <p>点击信箱，选择一张明信片，写下你想留下的话。</p>
+    <section class="postcard-drawer" aria-hidden="true"><div class="drawer-modal-card"><img class="mailbox-expand" src="素材/27.png" alt="展开的信封" /><div class="drawer-head"><span>选择一张明信片</span><button class="drawer-close" type="button">×</button></div><div class="postcard-list"></div><div class="postcard-editor" hidden><div class="postcard-preview"><span>POSTCARD</span><strong>给未来的你</strong><small>来自 CITY: KUNMING</small></div><textarea placeholder="写下你的留言……"></textarea><button class="send-postcard" type="button">寄出这张明信片</button></div></div></section><p class="mailbox-blessing" aria-live="polite"></p>
+  </main>
+  <script>
+    const box=document.querySelector('.mailbox-postbox');
+    const drawer=document.querySelector('.postcard-drawer');
+    const list=document.querySelector('.postcard-list');
+    list.innerHTML=Array.from({length:10},(_,i)=>`<button class="postcard-option" type="button" data-card="${i+1}"><span>POSTCARD ${String(i+1).padStart(2,'0')}</span></button>`).join('');
+    const options=document.querySelectorAll('.postcard-option');
+    const editor=document.querySelector('.postcard-editor');
+    const close=document.querySelector('.drawer-close');
+    let clicks=0;
+    const step=document.querySelector('.mailbox-step');
+    const blessing=document.querySelector('.mailbox-blessing');
+    box.addEventListener('click',()=>{ clicks++; if(clicks===1){box.classList.add('is-open');} if(clicks===2){box.classList.add('is-open');step.classList.add('is-visible');} });
+    step.addEventListener('click',()=>{drawer.classList.add('is-open');drawer.setAttribute('aria-hidden','false');});
+    options.forEach(option=>option.addEventListener('click',()=>{options.forEach(x=>x.classList.remove('selected'));option.classList.add('selected');editor.hidden=false;}));
+    close.addEventListener('click',()=>{drawer.classList.remove('is-open');drawer.setAttribute('aria-hidden','true');});
+    document.querySelector('.send-postcard').addEventListener('click',()=>{drawer.classList.remove('is-open');step.classList.remove('is-visible');box.classList.remove('is-open');clicks=0;setTimeout(()=>{drawer.setAttribute('aria-hidden','true');blessing.textContent='愿你收到的每一封信，都带着一点温柔。';},650);});
+  </script>
+</body></html>
